@@ -1,0 +1,6 @@
+{
+  "name": "Calculation",
+  "description": "All-in-one Speed, Duri (Distance), and Samay (Time) calculator with unit conversion, step-by-step formulas, and calculation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

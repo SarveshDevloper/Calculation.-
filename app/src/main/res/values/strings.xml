@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Calculation</string>
+    <string name="app_subtitle">Chaal • Duri • Samay Calculator</string>
+    <string name="mode_question">Kya nikalna hai?</string>
+    <string name="mode_speed">Speed</string>
+    <string name="mode_speed_sub">Chaal</string>
+    <string name="mode_distance">Duri</string>
+    <string name="mode_distance_sub">Distance</string>
+    <string name="mode_time">Samay</string>
+    <string name="mode_time_sub">Time</string>
+
+    <string name="label_distance">Duri (Distance)</string>
+    <string name="label_time">Samay (Time)</string>
+    <string name="label_speed">Speed (Chaal)</string>
+    <string name="hint_number">Number dalein</string>
+
+    <string name="unit_km">km</string>
+    <string name="unit_m">meter</string>
+    <string name="unit_min">minute</string>
+    <string name="unit_hr">ghante</string>
+    <string name="unit_sec">second</string>
+    <string name="unit_kmh">km/h</string>
+    <string name="unit_ms">m/s</string>
+
+    <string name="btn_calculate">Jawab Nikalein</string>
+    <string name="btn_reset_inputs">Reset</string>
+    <string name="btn_clear_history">Clear</string>
+    <string name="btn_copy_result">Jawab copy karein</string>
+    <string name="copied_feedback">Jawab copy ho gaya!</string>
+
+    <string name="result_title">Sahi Jawab</string>
+    <string name="steps_title">Step-by-Step Formula</string>
+    <string name="history_title">Purana Hisab (History)</string>
+    <string name="history_empty_title">Abhi koi hisab nahi hai</string>
+    <string name="history_empty_tip">Upar number daalkar Jawab Nikalein dabayein</string>
+
+    <string name="error_invalid_inputs">Kripya dono dabbon mein sahi positive number dalein!</string>
+    <string name="cd_mode_speed">Speed mode</string>
+    <string name="cd_mode_distance">Distance mode</string>
+    <string name="cd_mode_time">Time mode</string>
+    <string name="cd_copy_result">Copy result</string>
+    <string name="cd_delete_item">Delete history item</string>
+    <string name="cd_reset_inputs">Reset inputs</string>
+    <string name="cd_history_empty">No calculation history</string>
+</resources>
